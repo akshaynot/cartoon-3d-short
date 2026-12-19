@@ -1,0 +1,31 @@
+{
+  "name": "animated-shorts",
+  "version": "1.0.0",
+  "description": "Vertical cartoon story starter for Codex",
+  "scripts": {
+    "test": "python scripts/check.py",
+    "studio": "remotion studio src/index.tsx",
+    "stills": "node scripts/bridge-stills.mjs",
+    "mix": "python -X utf8 audio/mix.py",
+    "video": "remotion render src/index.tsx --gl=angle --concurrency=1 --scale=1.3333333333333333 --timeout=180000"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "@react-three/fiber": "9.8.2",
+    "@react-three/postprocessing": "3.2.2",
+    "@remotion/bundler": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "@remotion/renderer": "4.0.550",
+    "@remotion/three": "4.0.550",
+    "@types/react": "19.3.4",
+    "@types/three": "0.180.0",
+    "postprocessing": "6.39.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.550",
+    "three": "0.180.0",
+    "typescript": "7.0.2"
+  },
+  "private": true
+}

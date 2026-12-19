@@ -1,0 +1,14 @@
+node_modules/
+.venv/
+__pycache__/
+_cache/
+out/
+voice/
+*.wav
+*.mp4
+*.npy
+audio/cues.md
+.env*
+references/frames/
+references/sheets/
+*.log
